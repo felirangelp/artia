@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artia - Taller de Manualidades para Mujeres</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Artia</div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-nosotros">Nosotras</a></li>
+                <li><a href="#clases">Clases</a></li>
+                <li><a href="#tienda">Tienda</a></li>
+                <li><a href="#articulos">Artículos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Crea, Aprende, Sanas</h1>
+            <p class="hero-subtitle">Un espacio donde las manualidades se convierten en arte y sanación</p>
+            <div class="hero-buttons">
+                <a href="#clases" class="btn btn-primary">Explorar Clases</a>
+                <a href="#tienda" class="btn btn-secondary">Ver Kits</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <!-- Imagen gratuita de Unsplash - Manualidades -->
+            <img src="https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=1200&q=80" alt="Taller Artia - Manualidades" class="hero-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <div class="hero-gradient"></div>
+        </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section id="sobre-nosotros" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sobre Artia</h2>
+                <p class="section-description">Un taller creado para mujeres que buscan expresarse a través del arte y encontrar sanación en cada creación</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon purple">✂️</div>
+                    <h3>Talleres Presenciales</h3>
+                    <p>Reuniones donde aprendemos juntas diferentes técnicas de manualidades</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon fuchsia">🎨</div>
+                    <h3>Comunidad</h3>
+                    <p>Un espacio seguro para compartir, crear y crecer juntas</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon orange">💝</div>
+                    <h3>Sanación</h3>
+                    <p>Descubre cómo las manualidades pueden ser una herramienta de bienestar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clases y Tutoriales -->
+    <section id="clases" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Clases y Tutoriales</h2>
+                <p class="section-description">Aprende nuevas técnicas con nuestros videos explicativos</p>
+            </div>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <!-- Imagen gratuita de Unsplash - Bordado -->
+                        <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?w=1280&h=720&fit=crop&q=80" alt="Introducción al Bordado" onerror="this.style.display='none';">
+                        <div class="play-button">▶</div>
+                        <div class="video-overlay"></div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Introducción al Bordado</h3>
+                        <p>Técnicas básicas para comenzar tu primer proyecto</p>
+                        <span class="video-duration">15 min</span>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <!-- Imagen gratuita de Unsplash - Pintura -->
+                        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=1280&h=720&fit=crop&q=80" alt="Pintura en Tela" onerror="this.style.display='none';">
+                        <div class="play-button">▶</div>
+                        <div class="video-overlay"></div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Pintura en Tela</h3>
+                        <p>Aprende a crear diseños únicos en tus prendas</p>
+                        <span class="video-duration">20 min</span>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <!-- Imagen gratuita de Unsplash - Macramé -->
+                        <img src="https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=1280&h=720&fit=crop&q=80" alt="Macramé Moderno" onerror="this.style.display='none';">
+                        <div class="play-button">▶</div>
+                        <div class="video-overlay"></div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Macramé Moderno</h3>
+                        <p>Crea decoración para tu hogar con nudos elegantes</p>
+                        <span class="video-duration">25 min</span>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail">
+                        <!-- Imagen gratuita de Unsplash - Cerámica -->
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=1280&h=720&fit=crop&q=80" alt="Cerámica Básica" onerror="this.style.display='none';">
+                        <div class="play-button">▶</div>
+                        <div class="video-overlay"></div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Cerámica Básica</h3>
+                        <p>Primeros pasos en el mundo de la cerámica artesanal</p>
+                        <span class="video-duration">30 min</span>
+                    </div>
+                </div>
+            </div>
+            <div class="section-footer">
+                <a href="#" class="btn btn-outline">Ver Todos los Tutoriales</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- E-commerce / Tienda -->
+    <section id="tienda" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kits de Manualidades</h2>
+                <p class="section-description">Todo lo que necesitas para crear desde casa</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <!-- Imagen gratuita de Unsplash - Kit de Bordado -->
+                        <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?w=800&h=800&fit=crop&q=80" alt="Kit de Bordado Inicial" onerror="this.style.display='none';">
+                        <div class="product-badge">Nuevo</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Kit de Bordado Inicial</h3>
+                        <p>Incluye hilos, agujas, bastidor y guía paso a paso</p>
+                        <div class="product-footer">
+                            <span class="product-price">$45.000</span>
+                            <button class="btn btn-small">Agregar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <!-- Imagen gratuita de Unsplash - Kit de Pintura -->
+                        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=800&h=800&fit=crop&q=80" alt="Kit de Pintura Textil" onerror="this.style.display='none';">
+                        <div class="product-badge">Popular</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Kit de Pintura Textil</h3>
+                        <p>Pinturas especiales, pinceles y plantillas de diseño</p>
+                        <div class="product-footer">
+                            <span class="product-price">$38.000</span>
+                            <button class="btn btn-small">Agregar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <!-- Imagen gratuita de Unsplash - Kit de Macramé -->
+                        <img src="https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=800&h=800&fit=crop&q=80" alt="Kit de Macramé" onerror="this.style.display='none';">
+                        <div class="product-badge">Destacado</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Kit de Macramé</h3>
+                        <p>Cuerdas de algodón, anillas de madera y tutorial</p>
+                        <div class="product-footer">
+                            <span class="product-price">$32.000</span>
+                            <button class="btn btn-small">Agregar</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <!-- Imagen gratuita de Unsplash - Kit de Cerámica -->
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=800&h=800&fit=crop&q=80" alt="Kit de Cerámica" onerror="this.style.display='none';">
+                        <div class="product-badge">Nuevo</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Kit de Cerámica</h3>
+                        <p>Arcilla, herramientas básicas y guía de técnicas</p>
+                        <div class="product-footer">
+                            <span class="product-price">$55.000</span>
+                            <button class="btn btn-small">Agregar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-footer">
+                <a href="#" class="btn btn-outline">Ver Catálogo Completo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artículos -->
+    <section id="articulos" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Artículos sobre Sanación</h2>
+                <p class="section-description">Descubre cómo las manualidades pueden transformar tu bienestar</p>
+            </div>
+            <div class="articles-grid">
+                <article class="article-card">
+                    <div class="article-image">
+                        <!-- Imagen gratuita de Unsplash - Bienestar y Sanación -->
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=1200&h=720&fit=crop&q=80" alt="El Arte como Terapia" onerror="this.style.display='none';">
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">Bienestar</span>
+                        <h3>El Arte como Terapia: Cómo las Manualidades Sanan</h3>
+                        <p>Explora la conexión entre la creatividad y el bienestar emocional...</p>
+                        <a href="#" class="article-link">Leer más →</a>
+                    </div>
+                </article>
+                <article class="article-card">
+                    <div class="article-image">
+                        <!-- Imagen gratuita de Unsplash - Mindfulness -->
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=1200&h=720&fit=crop&q=80" alt="Mindfulness en Cada Puntada" onerror="this.style.display='none';">
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">Mindfulness</span>
+                        <h3>Mindfulness en Cada Puntada</h3>
+                        <p>Descubre cómo el bordado puede ser una práctica meditativa...</p>
+                        <a href="#" class="article-link">Leer más →</a>
+                    </div>
+                </article>
+                <article class="article-card">
+                    <div class="article-image">
+                        <!-- Imagen gratuita de Unsplash - Comunidad de Mujeres -->
+                        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1200&h=720&fit=crop&q=80" alt="Crear Juntas" onerror="this.style.display='none';">
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">Comunidad</span>
+                        <h3>Crear Juntas: El Poder de la Comunidad</h3>
+                        <p>La importancia de compartir espacios creativos con otras mujeres...</p>
+                        <a href="#" class="article-link">Leer más →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2 class="section-title">Únete a Artia</h2>
+                    <p>¿Tienes preguntas o quieres saber más sobre nuestros talleres?</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span>felirangelp@yahoo.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <span>+57 300 123 4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>Bogotá, Colombia</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Artia</h3>
+                    <p>Taller de manualidades para mujeres</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#clases">Clases</a></li>
+                        <li><a href="#tienda">Tienda</a></li>
+                        <li><a href="#articulos">Artículos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociales</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/artia.taller/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="YouTube">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Artia. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
